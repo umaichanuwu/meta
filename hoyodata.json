@@ -447,6 +447,12 @@
                 "manifest": "edb916e5a1ca140c_65fc23eec5dce74324cada65dc595341",
                 "inner_build": "28nuQlEyEGAX",
                 "date": "20260918"
+            },
+            "4.7": {
+                "build": "83LId4LQZKoD",
+                "manifest": "08c01a4f44bfa674_38615c5752d4bdeb90700ad54e5a54b1",
+                "inner_build": "8Mu3l7s23x8Q",
+                "date": "20261030"
             }
         }
     },
