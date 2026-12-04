@@ -632,5 +632,48 @@
                 "manifest": "023518ab349f7365_9e52d5132ba03a37ec0161c5cedbaafc"
             }
         }
+    },
+    "hyg": {
+        "name": "PetitPlanet",
+        "scatterURL": "",
+        "blocksRef": "PetitPlanet_Data/StreamingAssets/AssetBundle/blocks",
+        "blocksFormat": "blk",
+        "minVersion": "1.0",
+        "urls": {
+            "full": {},
+            "update": {},
+            "sophon": {
+                "1.0": "https://autopatchos.hygxbgd.com/download/update/$5/$6/$8/$1/$7"
+            }
+        },
+        "replaces": {
+            "$0": "VERSION_HASH",
+            "$1": "VERSION_CODE",
+            "$2": "VERSION_FROM",
+            "$3": "VERSION_TO",
+            "$4": "PART_NUMBER",
+            "$5": "SOPHON_MODE",
+            "$6": "SOPHON_PATH",
+            "$7": "SOPHON_BUILD",
+            "$8": "VERSION_DATE"
+        },
+        "filesIndex": false,
+        "filesIndexOptions": {},
+        "sophonInfos": {
+            "game": "viiywh5G2H",
+            "package": "vW3pGuqDaE",
+            "password": "eEhnwYQZDOxF",
+            "path": "cxia95vzxa0w"
+        },
+        "hashes": {},
+        "updatesHashesSpecial": {},
+        "updatesHashes": {},
+        "sophonHashes": {
+            "1.0": {
+                "build": "hnYXZSYgvVN7",
+                "manifest": "a4eaf7d81d516d0e_085432196ec8920039856fd51d9961fe",
+                "date": "20261119"
+            }
+        }
     }
 }
