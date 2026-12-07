@@ -630,6 +630,10 @@
             "3.3": {
                 "build": "KjHGqRMV1ck0",
                 "manifest": "023518ab349f7365_9e52d5132ba03a37ec0161c5cedbaafc"
+            },
+            "3.4": {
+                "build": "pMwNdJWhCPVE",
+                "manifest": "1cbce331657b3ef3_e90c703ead5b950a2984e0e7c1304fe5"
             }
         }
     },
